@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShudSwad - Indian vegetarian food inspiration. Taste That Wins Hearts.">
+  <meta name="keywords" content="ShudSwad, Indian vegetarian food, food inspiration, Sitamarhi">
+  <meta name="author" content="ShudSwad Student Project">
+  <title>ShudSwad | Taste That Wins Hearts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ShudSwad home">
+      <span class="brand-mark">शु</span>
+      <span>Shud<span>Swad</span><small>TASTE THAT WINS HEARTS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#discover">Food Ideas</a>
+      <a href="#campaign">Campaign</a><a href="#social">Social Media</a><a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">INDIAN VEGETARIAN FOOD • FOOD INSPIRATION</p>
+        <h1>Good food.<br><em>Happy hearts.</em></h1>
+        <p class="hero-copy">Discover colourful Indian vegetarian food ideas, familiar flavours and little moments worth sharing.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#discover">Explore food ideas</a>
+          <a class="button button-light" href="#campaign">View our campaign</a>
+        </div>
+        <p class="location-note">A student digital marketing project · Sitamarhi, Bihar</p>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1100&q=85" alt="Indian vegetarian meal served on a thali">
+        <div class="floating-note"><span>🌿</span><div><strong>Made for food lovers</strong><small>Food • Flavours • Inspiration</small></div></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Brand values">
+      <span>🌶️ Indian flavours</span><span>🥗 Vegetarian inspiration</span><span>❤️ Made to share</span><span>📍 Sitamarhi focus</span>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-image">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Colourful vegetarian food bowl">
+        <span class="image-label">A little flavour, a lot of joy</span>
+      </div>
+      <div class="section-copy">
+        <p class="eyebrow">GET TO KNOW US</p>
+        <h2>Welcome to <em>ShudSwad.</em></h2>
+        <p>ShudSwad is a sample Indian vegetarian food brand created for a college digital marketing project. The idea is to share food inspiration and introduce a friendly, welcoming food identity through social media.</p>
+        <p>Our proposed brand personality is warm, traditional, fresh and approachable. We use simple messages and colourful food visuals to connect with food lovers.</p>
+        <div class="brand-palette"><span title="Saffron orange"></span><span title="Cream"></span><span title="Dark brown"></span><span title="Leaf green"></span></div>
+        <small class="muted">Brand colours: saffron · cream · brown · leaf green</small>
+      </div>
+    </section>
+
+    <section class="section discover-section" id="discover">
+      <div class="section-heading">
+        <p class="eyebrow">A FEAST FOR THE EYES</p>
+        <h2>Food ideas to <em>discover.</em></h2>
+        <p>Explore a few popular Indian vegetarian food categories featured in our sample content.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter food ideas">
+        <button class="filter-btn active" data-filter="all">All ideas</button>
+        <button class="filter-btn" data-filter="meals">Meals</button>
+        <button class="filter-btn" data-filter="snacks">Snacks</button>
+        <button class="filter-btn" data-filter="sweets">Sweets</button>
+      </div>
+      <div class="food-grid">
+        <article class="food-card" data-category="meals"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=80" alt="Indian thali"><div><span class="food-type">MEALS</span><h3>Traditional Thali</h3><p>A colourful plate inspired by familiar Indian meal favourites.</p></div></article>
+        <article class="food-card" data-category="meals"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80" alt="Paneer curry"><div><span class="food-type">MEALS</span><h3>Paneer Special</h3><p>A rich-looking vegetarian dish idea for a food feature.</p></div></article>
+        <article class="food-card" data-category="snacks"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Indian samosas"><div><span class="food-type">SNACKS</span><h3>Evening Snacks</h3><p>Snack-time inspiration for a quick social media post.</p></div></article>
+        <article class="food-card" data-category="sweets"><img src="https://images.unsplash.com/photo-1666190092159-4b9b3b5d2c2b?auto=format&fit=crop&w=700&q=80" alt="Indian dessert"><div><span class="food-type">SWEETS</span><h3>Sweet Moments</h3><p>A dessert-themed idea for celebrations and special days.</p></div></article>
+      </div>
+      <p class="demo-note">Food images and categories are illustrative project content, not a confirmed restaurant menu.</p>
+    </section>
+
+    <section class="campaign-section" id="campaign">
+      <div class="campaign-inner">
+        <div><p class="eyebrow light-eyebrow">OUR DIGITAL CAMPAIGN</p><h2>30 days of<br><em>good conversations.</em></h2><p>A planned Instagram and Facebook campaign designed to introduce ShudSwad, share food content and encourage audience interaction.</p><a class="button button-cream" href="#social">See social strategy</a></div>
+        <div class="campaign-stats">
+          <div><strong>30</strong><span>Campaign days</span></div><div><strong>2</strong><span>Social platforms</span></div><div><strong>5</strong><span>Content themes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section strategy-section">
+      <div class="section-heading"><p class="eyebrow">CONTENT PILLARS</p><h2>More than just <em>promotion.</em></h2><p>A balanced mix helps a social media page stay useful, friendly and interesting.</p></div>
+      <div class="pillar-grid">
+        <div class="pillar"><span>📣</span><h3>Promotional posts</h3><p>Brand introduction and campaign creatives.</p></div>
+        <div class="pillar"><span>🍲</span><h3>Food showcases</h3><p>Food photos and product-style features.</p></div>
+        <div class="pillar"><span>💬</span><h3>Engagement</h3><p>Questions, polls, quizzes and conversations.</p></div>
+        <div class="pillar"><span>🌱</span><h3>Educational</h3><p>Food facts and simple ingredient information.</p></div>
+        <div class="pillar"><span>🎬</span><h3>Short videos</h3><p>Reel concepts and short-form storytelling.</p></div>
+      </div>
+    </section>
+
+    <section class="social-section" id="social">
+      <div class="social-copy"><p class="eyebrow light-eyebrow">FOLLOW THE FLAVOUR</p><h2>Let's make<br><em>food social.</em></h2><p>Our proposed campaign uses Instagram for visual discovery and engagement, and Facebook for local visibility and sharing.</p><div class="social-buttons"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div><small>These links open the platforms. They are not links to a live ShudSwad account.</small></div>
+      <div class="social-visual"><div class="social-tile tile-one">🍛<span>FOOD LOVE</span></div><div class="social-tile tile-two">🌿<span>FRESH IDEAS</span></div><div class="social-tile tile-three">❤️<span>SHARE JOY</span></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">SAY HELLO</p><h2>Have a food idea? <em>Share it.</em></h2><p>This sample contact form demonstrates a front-end interaction for the college project.</p></div>
+      <form id="contactForm" class="contact-form">
+        <label>Your name<input type="text" id="name" placeholder="Enter your name" required></label>
+        <label>Your email<input type="email" id="email" placeholder="Enter your email" required></label>
+        <label>Your message<textarea id="message" rows="4" placeholder="Write your message" required></textarea></label>
+        <button class="button button-primary" type="submit">Submit message</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+      <p class="demo-note">Demo only: this form does not send or store messages because no back-end service is connected.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">शु</span><span>Shud<span>Swad</span><small>TASTE THAT WINS HEARTS</small></span></a><p>© 2026 ShudSwad Student Project. Created for academic demonstration.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
